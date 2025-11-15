@@ -1,0 +1,77 @@
+/* Фон всей страницы */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Основной контейнер чата */
+.chat-container {
+  width: 400px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Заголовок */
+h1 {
+  text-align: center;
+  color: #333333;
+  margin-bottom: 20px;
+}
+
+/* Список сообщений */
+.message-list {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  min-height: 200px;
+  max-height: 300px;
+  overflow-y: auto;
+  background-color: #f9f9f9;
+  margin-bottom: 15px;
+}
+
+/* Каждое сообщение */
+.message {
+  padding: 8px 12px;
+  margin-bottom: 5px;
+  background-color: #e4e6eb;
+  border-radius: 20px;
+  max-width: 80%;
+}
+
+/* Контейнер поля ввода */
+.message-input {
+  display: flex;
+}
+
+/* Поле ввода */
+.message-input input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  outline: none;
+  margin-right: 8px;
+}
+
+/* Кнопка отправки */
+.message-input button {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background-color: #1877f2;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.message-input button:hover {
+  background-color: #145dbf;
+}
